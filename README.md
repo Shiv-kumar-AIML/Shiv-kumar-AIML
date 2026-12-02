@@ -1,15 +1,11 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Shiv Kumar — AI/ML Engineer" width="100%"/>
+<a href="https://shiv.techknowcrave.in/"><img src="assets/hero.svg" alt="Shiv Kumar — AI/ML Engineer. Click to chat with my AI portfolio" width="100%"/></a>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=67E8F9&center=true&vCenter=true&width=760&lines=Hey+%F0%9F%91%8B+I'm+Shiv+Kumar;AI%2FML+Engineer+%40+Mind+Roots;LLM+Agents+%C2%B7+RAG+%C2%B7+Computer+Vision;Building+AI+that+actually+ships+%F0%9F%9A%80" alt="Typing animation"/>
-
-<br/><br/>
-
-[![Portfolio](https://img.shields.io/badge/💬_Chat_with_my_AI_Portfolio-67E8F9?style=for-the-badge&labelColor=0D2538)](https://shiv.techknowcrave.in/)
-![Profile views](https://komarev.com/ghpvc/?username=Shiv-kumar-AIML&style=for-the-badge&color=0D2538&labelColor=0D2538&label=VIEWS)
+[![Portfolio](https://img.shields.io/badge/💬_Chat_with_my_AI_Portfolio-D9833B?style=for-the-badge&labelColor=3B2A22)](https://shiv.techknowcrave.in/)
+![Profile views](https://komarev.com/ghpvc/?username=Shiv-kumar-AIML&style=for-the-badge&color=D9833B&labelColor=3B2A22&label=VIEWS)
 
 </div>
 
@@ -39,7 +35,7 @@ I treat tokens, latency and cost like product features, because reliable AI is c
 
 ## 🌐 Socials
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D2538?style=for-the-badge&logo=googlechrome&logoColor=67E8F9)](https://shiv.techknowcrave.in/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-3B2A22?style=for-the-badge&logo=googlechrome&logoColor=F6EEE3)](https://shiv.techknowcrave.in/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiv-kumar-85013728a)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivam020930@gmail.com)
 
