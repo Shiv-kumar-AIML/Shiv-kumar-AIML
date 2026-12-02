@@ -4,126 +4,100 @@
 
 <br/>
 
-[![Chat with my AI Portfolio](https://img.shields.io/badge/💬_Chat_with_my_AI_Portfolio-67E8F9?style=for-the-badge&logoColor=0D2538&labelColor=0D2538&color=67E8F9)](https://shiv.techknowcrave.in/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D2538?style=for-the-badge&logo=linkedin&logoColor=67E8F9)](https://www.linkedin.com/in/shiv-kumar-85013728a)
-[![Email](https://img.shields.io/badge/Email-0D2538?style=for-the-badge&logo=gmail&logoColor=67E8F9)](mailto:shivam020930@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=67E8F9&center=true&vCenter=true&width=760&lines=Hey+%F0%9F%91%8B+I'm+Shiv+Kumar;AI%2FML+Engineer+%40+Mind+Roots;LLM+Agents+%C2%B7+RAG+%C2%B7+Computer+Vision;Building+AI+that+actually+ships+%F0%9F%9A%80" alt="Typing animation"/>
+
+<br/><br/>
+
+[![Portfolio](https://img.shields.io/badge/💬_Chat_with_my_AI_Portfolio-67E8F9?style=for-the-badge&labelColor=0D2538)](https://shiv.techknowcrave.in/)
+![Profile views](https://komarev.com/ghpvc/?username=Shiv-kumar-AIML&style=for-the-badge&color=0D2538&labelColor=0D2538&label=VIEWS)
 
 </div>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 👋 About me
+## 💫 About Me
 
-I'm an **Associate AI/ML Developer at Mind Roots**. I take AI from notebook to production: **tool-calling LLM agents, hybrid RAG, computer vision**, the backend around them, and the AWS infra that keeps them alive.
+🔭 **I'm currently working on**  
+Building production AI systems at Mind Roots: tool-calling LLM agents, RAG pipelines and computer vision, deployed end to end on AWS.
 
-I care about one thing more than demos: **AI that is reliable, measurable and cheap enough to run for real users.**
+👯 **I'm looking to collaborate on**  
+LLM-based applications, agentic AI and real-world computer vision problems.
 
-> 🤖 **My portfolio is itself an AI agent** (tools + hybrid RAG). Don't read about me, just ask it → **[shiv.techknowcrave.in](https://shiv.techknowcrave.in/)**
+🤝 **I'm looking for help with**  
+Inference optimization, model fine-tuning and scaling AI systems efficiently.
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+🌱 **I'm currently learning**  
+Advanced RAG architectures, LLM internals, fine-tuning, vision-language models.
 
-## 📊 Results I've shipped
+💬 **Ask me about**  
+LLM agents, RAG, YOLO / Computer Vision, FastAPI, PostgreSQL + pgvector, Docker and AWS deployments.
 
-<img src="assets/metrics.svg" width="100%" alt="Metrics: -35% tokens, -21% cost, -83% first-word latency, Recall@5 21/21, MRR 0.853"/>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## 🏗️ Systems I've built
-
-<img src="assets/pipeline.svg" width="100%" alt="Architecture of Dexter and Aureus"/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🛠️ Dexter · AI Tradesman
-Business assistant that turns **text, voice or photos** into quotes and invoices.
-- **63-tool agent** with SSE streaming + conversation memory
-- **Deterministic guardrails** and **confirmation gates** for sensitive actions
-- Hybrid architecture: modular-monolith API + **AI as a separate FastAPI microservice**
-- Deployed on **AWS** (EC2, ECR, RDS) · Docker · Nginx · CI/CD
-
-</td>
-<td width="50%" valign="top">
-
-### 📈 Aureus · AI Trading Academy
-AI Mentor microservice with **hybrid RAG** and chart understanding.
-- **pgvector + full-text + RRF** → Recall@5 **21/21**, MRR **0.853**
-- LLM **context routing**, **long-term memory**, chart analysis from screenshots
-- Replaced paid OpenAI TTS with local **Kokoro** → no per-request speech cost
-- Staging + prod via Docker Compose, Nginx, GitHub Actions
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎾 Padel Game Analysis · CV POC
-End-to-end match analyzer.
-- **YOLOv8** player + ball detection, stable **P1–P4 IDs** via Hungarian matching
-- Ball hits from **velocity spikes**, attributed to players (**72 hits** on a sample match)
-- Player score (0–100), 6 court zones, auto dashboards + heatmaps
-
-</td>
-<td width="50%" valign="top">
-
-### 🚨 Accident Detection System
-CNN classifier that flags **accident vs non-accident** CCTV frames for real-time monitoring and alerts.
-- TensorFlow / Keras · OpenCV · video processing
-
-</td>
-</tr>
-</table>
+⚡ **Fun fact**  
+I treat tokens, latency and cost like product features, because reliable AI is cheap AI. 💸
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🧰 Tech stack
+## 🌐 Socials
 
-<img src="assets/stack.svg" width="100%" alt="Tech stack"/>
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D2538?style=for-the-badge&logo=googlechrome&logoColor=67E8F9)](https://shiv.techknowcrave.in/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiv-kumar-85013728a)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivam020930@gmail.com)
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 💻 Tech Stack
+
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![LangChain](https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LANGGRAPH-8B5CF6?style=for-the-badge)
+![OpenAI](https://img.shields.io/badge/OPENAI_AGENTS_SDK-412991?style=for-the-badge)
+![HuggingFace](https://img.shields.io/badge/HUGGING_FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOV8-00FFFF?style=for-the-badge&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRES-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/PGVECTOR-336791?style=for-the-badge)
+![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/CHROMADB-FF6446?style=for-the-badge)
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,fastapi,postgres,redis,docker,kubernetes,aws,nginx,githubactions,git&theme=dark&perline=13" alt="Skill icons"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Shiv-kumar-AIML&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shiv-kumar-AIML&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Shiv-kumar-AIML&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shiv-kumar-AIML&theme=react-dark&hide_border=true&bg_color=0d1117&color=67e8f9&line=a78bfa&point=f0abfc" width="100%" alt="Contribution graph"/>
 
 </div>
 
-<details>
-<summary><b>Full breakdown by domain</b></summary>
-<br/>
-
-| Domain | Technologies |
-| :--- | :--- |
-| **GenAI & Agents** | OpenAI Agents SDK, LangChain, LangGraph, RAG, embeddings, tool calling, local models |
-| **Vision** | YOLOv8, U-Net, ByteTrack, Grounding DINO, OpenCV |
-| **Speech & NLP** | STT / TTS (Kokoro), OCR, NLTK |
-| **Backend & Data** | FastAPI, REST, PostgreSQL, pgvector, Redis, ChromaDB, Graph DB |
-| **Cloud & DevOps** | AWS (EC2, ECR, RDS), Docker, Docker Compose, Kubernetes, Nginx, GitHub Actions |
-
-</details>
-
-<img src="assets/divider.svg" width="100%" alt=""/>
-
-## 🧭 How I build
-
-| | |
-| :--- | :--- |
-| 📏 **Measure first** | If I can't put a number on it (tokens, latency, Recall@k, cost), it isn't an improvement. |
-| 🛡️ **Guardrails over hope** | Deterministic checks and confirmation gates around every sensitive tool call. |
-| 💸 **Cost is a feature** | Fewer tokens, local models where they fit, smarter routing. |
-| 🚢 **Ship it** | Dockerized, CI/CD-deployed, running on AWS, not stuck in a notebook. |
-
-## 🔭 Currently exploring
-
-`Advanced RAG architectures` · `LLM internals` · `Model fine-tuning` · `Vision-language models` · `Inference optimization`
-
-<img src="assets/divider.svg" width="100%" alt=""/>
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-### 🤝 Open to AI/ML engineering roles and interesting problems
-
-Building agents, RAG systems or vision products? Let's talk.
-
-**[💬 Ask my AI portfolio](https://shiv.techknowcrave.in/)** · **[LinkedIn](https://www.linkedin.com/in/shiv-kumar-85013728a)** · **[shivam020930@gmail.com](mailto:shivam020930@gmail.com)**
+<img src="https://github-profile-trophy.vercel.app/?username=Shiv-kumar-AIML&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies"/>
 
 </div>
+
+## ✍️ Random Dev Quote
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote"/>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt=""/>
