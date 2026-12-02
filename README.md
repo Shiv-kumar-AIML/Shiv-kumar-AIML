@@ -1,4 +1,4 @@
-<!-- ==================== HEADER ==================== -->
+[](url)<!-- ==================== HEADER ==================== -->
 <div align="center">
   <img width="100%" alt="Shiv Kumar — AI/ML Engineer" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,40:301B70,75:0969DA,100:00D9FF&amp;height=230&amp;section=header&amp;text=SHIV%20KUMAR&amp;fontSize=55&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=35&amp;desc=AI%20%2F%20ML%20ENGINEER&amp;descSize=19&amp;descAlignY=56" />
   <a href="https://shiv.techknowcrave.in/">
@@ -159,8 +159,7 @@ Currently working as an **Associate AI/ML Developer at Mind Roots**, developing 
 <div align="center">
   <img width="75%" alt="GitHub streak statistics" src="https://streak-stats.demolab.com?user=Shiv-kumar-AIML&amp;theme=tokyonight&amp;hide_border=true&amp;background=0D1117&amp;ring=00D9FF&amp;fire=00D9FF&amp;currStreakLabel=00D9FF" />
   <br/><br/>
-  <img width="98%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Shiv-kumar-AIML&amp;bg_color=0D1117&amp;color=00D9FF&amp;line=7B42BC&amp;point=FFFFFF&amp;area=true&amp;hide_border=true" />
-</div>
+  <img width="100%" alt="Contribution Activity Graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Shiv-kumar-AIML&amp;theme=react-dark&amp;hide_border=true&amp;area=true" />
 
 ---
 
