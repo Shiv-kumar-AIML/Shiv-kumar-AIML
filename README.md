@@ -21,22 +21,9 @@ I'm an **AI/ML Engineer** building intelligent, reliable, and cost-efficient AI 
 
 Currently working as an **Associate AI/ML Developer at Mind Roots**, developing LLM-powered agents, retrieval systems, multimodal applications, and AI microservices.
 
-```python
-class AIEngineer:
-    name = "Shiv Kumar"
-    role = "AI/ML Engineer"
-    specializations = [
-        "Agentic AI", "Large Language Models", "RAG",
-        "Computer Vision", "Deep Learning", "AI Architecture"
-    ]
-    current_focus = [
-        "Production AI Systems", "Advanced Retrieval", "LLM Optimization"
-    ]
-
-    def mission(self):
-        return "Build AI that solves real-world problems."
-```
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Think.+Build.+Deploy.;Engineering+Intelligence;Turning+Ideas+Into+AI+Systems" alt="AI Engineer"/>
+</div>
 - 🧠 Building tool-calling agents and agentic workflows.
 - 🔍 Developing hybrid RAG and intelligent retrieval pipelines.
 - 👁️ Working with computer vision and multimodal AI.
