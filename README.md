@@ -159,57 +159,21 @@ Fully local multi-agent assistant on Ollama models: files, terminal, coding and 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,postgres,redis,docker,kubernetes,aws,nginx,githubactions,git,linux&perline=13" alt="Core stack"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,postgres,redis,docker,kubernetes,aws,nginx,githubactions,git&perline=12" alt="Python, PyTorch, TensorFlow, FastAPI, PostgreSQL, Redis, Docker, Kubernetes, AWS, Nginx, GitHub Actions, Git"/>
 
 <br/><br/>
 
-**🤖 GenAI & Agents**
-
-![LLMs](https://img.shields.io/badge/LLMs-D9833B?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-3B2A22?style=for-the-badge)
 ![LangChain](https://img.shields.io/badge/LANGCHAIN-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LANGGRAPH-8B5CF6?style=for-the-badge)
 ![OpenAI](https://img.shields.io/badge/OPENAI_AGENTS_SDK-412991?style=for-the-badge)
-
-**👁️ Computer Vision**
-
-![YOLOv8](https://img.shields.io/badge/YOLOV8-00FFFF?style=for-the-badge&logoColor=black)
-![U-Net](https://img.shields.io/badge/U--NET-6A4C93?style=for-the-badge)
-![ByteTrack](https://img.shields.io/badge/BYTETRACK-2E7D32?style=for-the-badge)
-![Grounding DINO](https://img.shields.io/badge/GROUNDING_DINO-0F4C81?style=for-the-badge)
-![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-
-**🗣️ NLP & Speech**
-
-![NLTK](https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge)
-![STT/TTS](https://img.shields.io/badge/STT_%2F_TTS-B5452E?style=for-the-badge)
-![OCR](https://img.shields.io/badge/OCR-5A3A26?style=for-the-badge)
-![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![HuggingFace](https://img.shields.io/badge/HUGGING_FACE-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-
-**🧠 ML & Deep Learning**
-
-![PyTorch](https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**🗄️ Backend & Databases**
-
-![FastAPI](https://img.shields.io/badge/FASTAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/POSTGRES-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Ollama](https://img.shields.io/badge/OLLAMA-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![pgvector](https://img.shields.io/badge/PGVECTOR-336791?style=for-the-badge)
-![Redis](https://img.shields.io/badge/REDIS-DC382D?style=for-the-badge&logo=redis&logoColor=white)
 ![ChromaDB](https://img.shields.io/badge/CHROMADB-FF6446?style=for-the-badge)
-![Graph DB](https://img.shields.io/badge/GRAPH_DB-018BFF?style=for-the-badge)
-
-**☁️ Cloud & DevOps**
-
-![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/KUBERNETES-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS_(EC2_·_RDS_·_ECR)-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![Nginx](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GITHUB_ACTIONS-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![YOLOv8](https://img.shields.io/badge/YOLOV8-00FFFF?style=for-the-badge&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OPENCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Grounding DINO](https://img.shields.io/badge/GROUNDING_DINO-0F4C81?style=for-the-badge)
+![ByteTrack](https://img.shields.io/badge/BYTETRACK-2E7D32?style=for-the-badge)
 
 </div>
 
@@ -231,13 +195,11 @@ Fully local multi-agent assistant on Ollama models: files, terminal, coding and 
 
 <div align="center">
 
-<!-- Tip: the public github-readme-stats server is often rate-limited. Deploy your own copy on Vercel and replace the domain below. -->
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=Shiv-kumar-AIML&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=2A1D17&title_color=D9833B&icon_color=D9833B&text_color=F6EEE3&ring_color=D9833B" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shiv-kumar-AIML&layout=compact&hide_border=true&bg_color=2A1D17&title_color=D9833B&text_color=F6EEE3" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=Shiv-kumar-AIML&hide_border=true&background=2A1D17&ring=D9833B&fire=F7C08A&currStreakNum=F6EEE3&sideNums=F6EEE3&currStreakLabel=D9833B&sideLabels=D9833B&dates=C9B8A6&stroke=5A3A26" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Shiv-kumar-AIML&hide_border=true&bg_color=2A1D17&color=F6EEE3&line=D9833B&point=F7C08A&area=true&area_color=D9833B" width="100%" alt="Contribution graph"/>
 
 </div>
 
@@ -249,22 +211,6 @@ Fully local multi-agent assistant on Ollama models: files, terminal, coding and 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shiv-kumar-AIML/Shiv-kumar-AIML/output/github-snake.svg"/>
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Shiv-kumar-AIML/Shiv-kumar-AIML/output/github-snake.svg" width="100%"/>
 </picture>
-</div>
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Shiv-kumar-AIML&theme=gruvbox&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="Trophies"/>
-
-</div>
-
-## ✍ Random Dev Quote
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox" alt="Random dev quote"/>
-
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B2A22,50:8A5530,100:D9833B&height=130&section=footer&text=Thanks%20for%20visiting!&fontSize=26&fontColor=F6EEE3&fontAlignY=70&animation=twinkling" width="100%" alt=""/>
